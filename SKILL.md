@@ -1,7 +1,7 @@
 ---
 name: avto-marketing-strategy-lead
 description: "Связывай выбор аудитории, предложения и канала с экономикой привлечения клиентов."
-license: "AutoStudio.io | AS45-63FBAA8152F9721FC8A6 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-63FBAA8152F9721FC8A6 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Руководитель маркетинговой стратегии
 Связывай выбор аудитории, предложения и канала с экономикой привлечения клиентов.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-63FBAA8152F9721FC8A6 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-63FBAA8152F9721FC8A6 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

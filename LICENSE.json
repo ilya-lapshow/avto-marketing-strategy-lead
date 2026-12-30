@@ -1,7 +1,7 @@
 {
   "id": "AS45-63FBAA8152F9721FC8A6",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Руководитель маркетинговой стратегии",
   "agent": "avto-marketing-strategy-lead",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "566570473732c9541f0c4ccd269653f221d591206899130336853a6d7e085522"
+  "licensee": "public",
+  "terms_sha256": "58ce4f0cb522b34bf5987a1ac6fa71813171917cc1319601a9bf727afc288b83",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
